@@ -1,0 +1,146 @@
+{
+  "love": {
+    "positive": 2,
+    "negative": 0
+  },
+  "product": {
+    "positive": 1,
+    "negative": 1
+  },
+  "amaz": {
+    "positive": 1,
+    "negative": 0
+  },
+  "work": {
+    "positive": 1,
+    "negative": 0
+  },
+  "great": {
+    "positive": 1,
+    "negative": 0
+  },
+  "terribl": {
+    "positive": 0,
+    "negative": 1
+  },
+  "worst": {
+    "positive": 0,
+    "negative": 1
+  },
+  "purchas": {
+    "positive": 0,
+    "negative": 1
+  },
+  "ever": {
+    "positive": 0,
+    "negative": 1
+  },
+  "happi": {
+    "positive": 1,
+    "negative": 0
+  },
+  "servic": {
+    "positive": 1,
+    "negative": 0
+  },
+  "satisfi": {
+    "positive": 1,
+    "negative": 0
+  },
+  "custom": {
+    "positive": 1,
+    "negative": 1
+  },
+  "disappoint": {
+    "positive": 0,
+    "negative": 1
+  },
+  "wast": {
+    "positive": 0,
+    "negative": 1
+  },
+  "money": {
+    "positive": 0,
+    "negative": 1
+  },
+  "excel": {
+    "positive": 1,
+    "negative": 0
+  },
+  "qualiti": {
+    "positive": 1,
+    "negative": 1
+  },
+  "highli": {
+    "positive": 1,
+    "negative": 0
+  },
+  "recommend": {
+    "positive": 1,
+    "negative": 0
+  },
+  "bad": {
+    "positive": 0,
+    "negative": 1
+  },
+  "experi": {
+    "positive": 0,
+    "negative": 1
+  },
+  "would": {
+    "positive": 0,
+    "negative": 1
+  },
+  "buy": {
+    "positive": 0,
+    "negative": 1
+  },
+  "awesom": {
+    "positive": 1,
+    "negative": 0
+  },
+  "featur": {
+    "positive": 1,
+    "negative": 0
+  },
+  "much": {
+    "positive": 1,
+    "negative": 0
+  },
+  "horribl": {
+    "positive": 0,
+    "negative": 1
+  },
+  "support": {
+    "positive": 0,
+    "negative": 1
+  },
+  "rude": {
+    "positive": 0,
+    "negative": 1
+  },
+  "perfect": {
+    "positive": 1,
+    "negative": 0
+  },
+  "deliveri": {
+    "positive": 1,
+    "negative": 0
+  },
+  "exactli": {
+    "positive": 1,
+    "negative": 0
+  },
+  "want": {
+    "positive": 1,
+    "negative": 0
+  },
+  "good": {
+    "positive": 0,
+    "negative": 1
+  },
+  "poor": {
+    "positive": 0,
+    "negative": 1
+  }
+}
